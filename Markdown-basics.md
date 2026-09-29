@@ -63,3 +63,5 @@ category: assignment
 tags: minimal computing, publishing, digital humanities
 template: base.html
 ```
+
+## 6. Save your file somewhere you can find it again, for further editing and uploading to Github.
