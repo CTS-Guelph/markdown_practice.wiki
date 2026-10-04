@@ -1,4 +1,4 @@
-_This tutorial was adapted by Susan Brown from one created by Chelsea Miya for the Digital Pedagogy Institute 2025._
+_Note: This tutorial was adapted by Susan Brown from one created by Chelsea Miya for the Digital Pedagogy Institute 2025._
 
 ### Skill Level: Beginner
 
@@ -67,3 +67,7 @@ template: base.html
 ## 6. Save your file 
 
 Download as a markdown (.md) file somewhere you can find it again, for further editing and uploading to Github.
+
+**Acknowledgement**: Adapted from "[Create a Markdown Page](https://github.com/CTS-Guelph/ctrl-alt-dh/wiki/Create-a-Markdown-Page#1-open-dillinger)" tutorial created by Chelsea Miya for the Digital Pedagogy Institute 2025.
+
+
