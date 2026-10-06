@@ -1,4 +1,4 @@
-_Note: This tutorial builds on [Markdown basics](https://github.com/CTS-Guelph/markdown_practice/wiki/Markdown-basics). Complete that tutorial first._
+_Note: This tutorial builds on [Markdown basics](https://github.com/CTS-Guelph/markdown_practice/wiki/Markdown-basics). Complete that tutorial first. And keep the [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet/) handy._
 
 ### Skill Level: Beginner to Intermediate
 
