@@ -60,10 +60,10 @@ _Note: The frontmatter is like a set of guidelines for organizing and structurin
 
 ```
 title: My markdown practice file - feel free to give it another title
-date: 09-29-2026
+date: 2026-10-05
 category: assignment
 tags: minimal computing, publishing, digital humanities
-template: base.html
+<
 ```
 
 ## 6. Save your file 
