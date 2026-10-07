@@ -4,8 +4,6 @@ _Note: This tutorial was adapted by Susan Brown from one created by Chelsea Miya
 
 ### Skill Level: Beginner
 
-# Markdown Basics
-
 The purpose of this tutorial is to get you playing around with markdown using a very lightweight editing environment, before you start to interact with GitHub.
 
 **Note for CTS*4000 students: Do not complete your markdown assignment using Dillinger.** 
