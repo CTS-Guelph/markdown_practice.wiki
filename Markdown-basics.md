@@ -4,6 +4,14 @@ _Note: This tutorial was adapted by Susan Brown from one created by Chelsea Miya
 
 ### Skill Level: Beginner
 
+# Markdown Basics
+
+The purpose of this tutorial is to get you playing around with markdown using a very lightweight editing environment, before you start to interact with GitHub.
+
+**Note for CTS*4000 students: Do not complete your markdown assignment using Dillinger.** 
+
+It does not track the evolution of your code as required for that assignment. If you want to use Dillinger to complete your markdown of a file for that assignment, you would need to create multiple versions of your files and create a commit for each on in the order in which it is completed, which is clumsy but doable.
+
 _For more Markdown tips, see the [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet/)._
 
 ## 1. Launch Dillinger
