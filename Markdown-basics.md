@@ -76,4 +76,8 @@ tags: minimal computing, publishing, digital humanities
 
 Download as a markdown (.md) file somewhere you can find it again, for further editing and uploading to Github.
 
+### For CTS*4000 students:
+
+Do not complete the editing of your work towards your markdown assignment here. Once you feel comfortable with how markdown works, shift to using GitHub so you can track the evolution of your work.
+
 
