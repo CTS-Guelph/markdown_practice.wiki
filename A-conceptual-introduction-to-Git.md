@@ -257,7 +257,7 @@ If you use **github.dev** or the GitHub website editor, there is **no local copy
 * You can work offline: preview, revise, debug, and test locally, for example by building the journal with Pelican before anything is published.
 * You choose when to share. You can make interim commits and push when ready; on the web, every commit goes straight to GitHub.
 
-It's how people work with code. These are the standard tools for the journal's production, for static site production, and for web development generally, well beyond this course.
+It's how people work with code. These are the standard tools for the journal's production, for static site production, and for web development generally, well beyond this course. Learning to use these tools positions you to collaborate in the production of the journal.
 
 ---
 
