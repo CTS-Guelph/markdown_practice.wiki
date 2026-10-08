@@ -280,3 +280,5 @@ It's how people work with code. These are the standard tools for the journal's p
 These drawings are from 2017 so you will see the older terminology. So just bear in mind that master=main, that a triangle=delta=change, and that the syntax is what you would type if you were using the terminal/command line instead of using a GUI like VS Code. (You can use the terminal within VS code, if you want to experiment. You could use the Sandbox folder in the repo for that).
 
 [^1]: Catalin Cimpanu, "[GitHub to replace ‘master’ with ‘main’ starting next month](https://www.zdnet.com/article/github-to-replace-master-with-main-starting-next-month/). Zdnet, September 19, 2020.
+
+*Produced with help from Claude to check/correct my own understandings of things and to produce the Mermaid diagrams.*
