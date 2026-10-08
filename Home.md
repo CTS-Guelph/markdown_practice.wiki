@@ -1,3 +1,5 @@
 Welcome to the markdown_practice wiki!
 
-This is a space for CTS students to practice using GitHub and to submit their markdown assignments
+This repository is a space for CTS students to practice using GitHub and to submit their markdown assignments.
+
+These tutorial to support the assignment are listed in the suggested order.
